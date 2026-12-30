@@ -1,0 +1,3 @@
+# made by build.cmd and the tests
+*.exe
+__pycache__/
